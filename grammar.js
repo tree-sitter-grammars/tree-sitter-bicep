@@ -41,7 +41,7 @@ const primitive_types = [
 ];
 
 
-module.exports = grammar({
+export default grammar({
   name: 'bicep',
 
   conflicts: $ => [
