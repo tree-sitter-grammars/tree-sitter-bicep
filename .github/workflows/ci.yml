@@ -27,8 +27,12 @@ jobs:
       - name: Run tests
         uses: tree-sitter/parser-test-action@v3
       - name: Set up examples
-        run: |-
-          git clone https://github.com/Azure/bicep examples/bicep --single-branch --depth=1 --filter=blob:none
+        uses: actions/checkout@v7
+        with:
+          repository: Azure/bicep
+          ref: 959dbbb4490b92f9db41e4e69afb6162be70d651
+          path: examples/bicep
+          filter: blob:none
       - name: Parse examples
         uses: tree-sitter/parse-action@v5
         with:
