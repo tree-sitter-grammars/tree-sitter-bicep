@@ -38,6 +38,7 @@ jobs:
         with:
           files: |
             examples/**/*.bicep
+            examples/**/*.bicepparam
             !examples/bicep/src/Bicep.Cli.E2eTests/src/examples/extensions.ff/main.bicep
             !examples/bicep/src/Bicep.Cli.E2eTests/src/examples/extensions.prod/main.bicep
             !examples/bicep/src/Bicep.Cli.E2eTests/src/examples/local-deploy/main.bicep
@@ -99,6 +100,8 @@ jobs:
             examples/bicep/src/Bicep.Core.Samples/Files/baselines/Parameters_LF/main.tokens.bicep
             examples/bicep/src/Bicep.Core.Samples/Files/baselines/Variables_LF/main.syntax.bicep
             examples/bicep/src/Bicep.Core.Samples/Files/baselines/Variables_LF/main.tokens.bicep
+            examples/bicep/src/Bicep.Core.Samples/Files/baselines_bicepparam/Expressions/parameters.syntax.bicepparam
+            examples/bicep/src/Bicep.Core.Samples/Files/baselines_bicepparam/Expressions/parameters.tokens.bicepparam
             examples/bicep/src/Bicep.Core.Samples/Files/baselines_bicepparam/Invalid_Imports/foo.bicep
             examples/bicep/src/Bicep.Decompiler.IntegrationTests/Files/Working/issue5455/nested_StorageRoleDeploymentResource.bicep
             examples/bicep/src/Bicep.Decompiler.IntegrationTests/Files/Working/nested-outer/nested_testnested.bicep

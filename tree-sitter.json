@@ -6,7 +6,8 @@
       "camelcase": "Bicep",
       "scope": "source.bicep",
       "file-types": [
-        "bicep"
+        "bicep",
+        "bicepparam"
       ],
       "injection-regex": "^bicep$"
     }
