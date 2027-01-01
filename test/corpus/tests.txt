@@ -565,3 +565,56 @@ output displayName string = myParent::myChild.properties.displayName
           (identifier))
         (property_identifier))
       (property_identifier))))
+
+==============================================
+Parameter values in a .bicepparam file
+==============================================
+
+using 'main.bicep'
+
+param name = 'a'
+param tags = {
+  env: 'dev'
+}
+param count = 3
+
+---
+
+(infrastructure
+  (using_statement
+    (string
+      (string_content)))
+  (parameter_declaration
+    (identifier)
+    (string
+      (string_content)))
+  (parameter_declaration
+    (identifier)
+    (object
+      (object_property
+        (identifier)
+        (string
+          (string_content)))))
+  (parameter_declaration
+    (identifier)
+    (number)))
+
+==============================================
+Parameters with a type
+==============================================
+
+param name string
+param count int = 3
+
+---
+
+(infrastructure
+  (parameter_declaration
+    (identifier)
+    (type
+      (primitive_type)))
+  (parameter_declaration
+    (identifier)
+    (type
+      (primitive_type))
+    (number)))
