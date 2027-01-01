@@ -159,8 +159,11 @@ export default grammar({
     parameter_declaration: $ => seq(
       'param',
       $.identifier,
-      $.type,
-      optional(seq('=', $.expression)),
+      choice(
+        seq($.type, optional(seq('=', $.expression))),
+        // a .bicepparam file gives values to parameters that have their type in the .bicep file
+        seq('=', $.expression),
+      ),
     ),
 
     resource_declaration: $ => seq(
